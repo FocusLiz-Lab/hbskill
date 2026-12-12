@@ -18,8 +18,8 @@
     },
     "https://www.youtube.com/watch?v=7mEK5wZHpto": {
       "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261116 蘑菇与心智及免疫系统健康 - 保罗·史塔梅茨（Paul Stamets）.md",
-      "sha256": "bb901c5dc6543cbd73a029777ed9d6831a2345b50909607e043feba7c93a18b5",
-      "atoms": 56
+      "sha256": "d6b26c76f3709eae98937d20a8572973d348dae9ff584f39b20532edc925d2ba",
+      "atoms": 135
     },
     "https://www.youtube.com/watch?v=8YHTMsy0bT8": {
       "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261119 精华解读：尼古丁对大脑和身体的影响，以及如何戒烟或戒电子烟.md",
@@ -45,6 +45,36 @@
       "source_path": "youtube_transcript/视频转录07 关系沟通与人生策略/261112 核心要点：情绪与社交因素如何影响学习｜玛丽·海伦·伊莫尔迪诺-杨博士.md",
       "sha256": "0c15555b75840aa7c944da5f16161bddac9d17e3aa9dec7955064bcd82cf7c1f",
       "atoms": 24
+    },
+    "https://www.youtube.com/watch?v=KVDs3-zuTyo": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261126 精华合集：如何更好地学习，创造你最好的未来 - Tim Ferriss.md",
+      "sha256": "e8739c25cba8146951d25f1a0740a553fb59550ce3872239cd10482e2d6f2b07",
+      "atoms": 20
+    },
+    "https://www.youtube.com/watch?v=MqVTEJSLqr0": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261130 男性与女性的记忆差异 - 拉里·卡希尔博士.md",
+      "sha256": "1245591960b3ab7b9028d7f6d4610d760ef5d88f265b191fe3bbb805197f0b25",
+      "atoms": 74
+    },
+    "https://www.youtube.com/watch?v=69dViygYEyI": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261203 基础必修课：如何打造体能与耐力 - Dr. Andy Galpin.md",
+      "sha256": "7dd13f038639179c8c0efe0e36c61cf5c30eb1af2c745cc040c4ac4771c93104",
+      "atoms": 25
+    },
+    "https://www.youtube.com/watch?v=2MVPbYbZ7ao": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261207 掌握专注力、学习与创造力 - Vinod Menon 博士.md",
+      "sha256": "36be14cac178b603123e13c956681c9b85d880c62eebb0530aef8f4cf3a3a104",
+      "atoms": 89
+    },
+    "https://www.youtube.com/watch?v=XViYVrtQgYo": {
+      "source_path": "youtube_transcript/视频转录01 睡眠节律与日常能量/261210 核心精要：冥想的科学原理与有效练习法.md",
+      "sha256": "e30c5bcf4dc7531ac2d5dcf2e0d1a015f771eea94779acb3c7755fa56569a953",
+      "atoms": 14
+    },
+    "https://www.youtube.com/watch?v=brzkTni-nTQ": {
+      "source_path": "youtube_transcript/视频转录07 关系沟通与人生策略/261123 活在当下的力量，让生命更丰盈 - 埃克哈特·托利.md",
+      "sha256": "1c1f54a450ca264b16e646346b3117a3beb10e5a84f6d7bd901de7bfdd4abdae",
+      "atoms": 53
     }
   }
 }

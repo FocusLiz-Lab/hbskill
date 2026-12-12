@@ -1,7 +1,7 @@
 {
   "updated_on": "2026-10-29",
   "before": 31716,
-  "after": 32491,
+  "after": 32845,
   "added": 405,
   "local_source_groups": 454,
   "added_source_groups": 35,
@@ -12,8 +12,8 @@
   "files": [
     {
       "file": "atoms.jsonl",
-      "bytes": 38453807,
-      "sha256": "03cb37b9a9a27e3f9d53741da6950cf3ab11bfaacda6da5ffff27aa2676d900d"
+      "bytes": 38947217,
+      "sha256": "fbb78fdc99313cd929ff69dcaa8bccf958e7de6b657a77f036cbdd76850c4887"
     },
     {
       "file": "atoms_2020Q4.jsonl",
@@ -137,8 +137,8 @@
     },
     {
       "file": "atoms_2026Q4.jsonl",
-      "bytes": 520359,
-      "sha256": "031909a2ec54cf79e6729f2eff41cb3a8fc8b10b5b690e3d94aa40fc548a80a1"
+      "bytes": 1013769,
+      "sha256": "e5bb65c051f23836dd5471635de1d22673a5df17e628d1c22512ce9dfb5f0ad1"
     }
   ],
   "sources": [
